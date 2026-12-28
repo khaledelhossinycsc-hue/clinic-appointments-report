@@ -1,0 +1,32 @@
+appointment_id,patient_ref,doctor,department,date,time,duration_min,status,fee_egp
+A001,P001, dr. sara adel ,general,2026-12-21,08:00,30,Completed,350 EGP
+A002,P002,Omar Hassan,dental,2026-12-21,09:30,45,SCHEDULED,500
+A003,P003,Nadia  Mansour,pediatrics,2026-12-22,11:00,15,no_show,250.00
+A004,P004,Dr. Sara Adel,general,2026-12-22,14:00,60,Cancelled,0
+A005,P005,Karim Nabil,cardiology,2026-12-23,16:00,30,completed,"1,200 EGP"
+A006,P006,Omar Hassan,dental,2026-12-24,20:00,30,completed,600 egp
+A007,P007,Nadia Mansour,pediatrics,2026-12-25,10:00,45min,completed,400
+A008,P008,Karim Nabil,cardiology,2026-12-27,18:30,60,scheduled,900
+A009,P009,Dr. Sara Adel,general,2026-12-26,12:00,30,completed,300
+A010,P001,Dr. Sara Adel,general,2026-12-21,08:00,30,completed,350
+A011,P010,Omar Hassan,dental,2026-12-21,09:30,30,scheduled,500
+A012,P011,Dr. Sara Adel,general,2026-12-22,14:00,30,scheduled,350
+A013,,P012,general,2026-12-23,10:00,30,completed,300
+A014,BADREF,Omar Hassan,dental,2026-12-23,12:00,30,completed,500
+A015,P013,,dental,2026-12-23,13:00,30,completed,500
+A016,P014,Omar Hassan,orthopedics,2026-12-23,14:00,30,completed,500
+A017,P015,Omar Hassan,dental,2025-02-30,10:00,30,done,500
+A018,P016,Omar Hassan,dental,2026-12-20,10:00,30,completed,500
+A019,P017,Omar Hassan,dental,2026-12-28,10:00,30,completed,500
+A020,P018,Omar Hassan,dental,2026-12-24,25:99,30,completed,500
+A021,P019,Omar Hassan,dental,2026-12-24,07:59,30,completed,500
+A022,P020,Omar Hassan,dental,2026-12-24,20:01,30,completed,500
+A023,P021,Omar Hassan,dental,2026-12-24,10:00,20,completed,500
+A024,P022,Omar Hassan,dental,2026-12-24,11:00,30,completed,0
+A025,P023,Omar Hassan,dental,2026-12-24,12:00,30,completed,-100
+A026,P024,Omar Hassan,dental,2026-12-24,13:00,30,cancelled,0
+A027,P025,Nadia Mansour,pediatrics,2026-12-25,15:00,15,no_show,250
+A028,P026,Karim Nabil,cardiology,2026-12-26,09:00,60,completed,850
+A029,P027,Dr. Sara Adel,general,2026-12-27,11:00,30,completed,350
+A030,P028,Omar Hassan,dental,2026-12-27,16:00,45,completed,550
+EOF

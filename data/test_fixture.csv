@@ -1,0 +1,13 @@
+appointment_id,patient_ref,doctor,department,date,time,duration_min,status,fee_egp
+T001,P001,Dr. Sara Adel,general,2026-12-21,08:00,30,completed,350 EGP
+T002,P002,Omar Hassan,dental,2026-12-27,20:00,45,no_show,500
+T003,P003,Nadia Mansour,pediatrics,2026-12-23,10:00,15,cancelled,0
+T004,P004,Nadia Mansour,pediatrics,2026-12-23,10:00,30,scheduled,400
+T005,P001,Dr. Sara Adel,general,2026-12-21,08:00,30,completed,350
+T006,,P005,general,2026-12-22,07:59,30,completed,300
+T007,BADREF,Omar Hassan,dental,2026-12-22,20:01,30,completed,500
+T008,P006,,cardiology,2026-12-22,12:00,60,completed,900
+T009,P007,Karim Nabil,orthopedics,2026-12-20,11:00,30,completed,500
+T010,P008,Karim Nabil,cardiology,2026-12-28,13:00,20,completed,500
+T011,P009,Omar Hassan,dental,2025-02-30,14:00,30,done,-50
+T012,P010,Dr. Sara Adel,general,2026-12-24,15:00,30,completed,0
